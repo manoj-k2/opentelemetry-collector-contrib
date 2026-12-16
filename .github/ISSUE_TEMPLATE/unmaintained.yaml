@@ -227,6 +227,7 @@ body:
       - processor/metricstarttime
       - processor/metricstransform
       - processor/probabilisticsampler
+      - processor/profilevalue
       - processor/redaction
       - processor/remotetap
       - processor/resource

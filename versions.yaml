@@ -229,6 +229,7 @@ module-sets:
       - github.com/open-telemetry/opentelemetry-collector-contrib/processor/metricstarttimeprocessor
       - github.com/open-telemetry/opentelemetry-collector-contrib/processor/metricstransformprocessor
       - github.com/open-telemetry/opentelemetry-collector-contrib/processor/probabilisticsamplerprocessor
+      - github.com/newrelic-forks/opentelemetry-collector-contrib/processor/profilevalueprocessor
       - github.com/open-telemetry/opentelemetry-collector-contrib/processor/redactionprocessor
       - github.com/open-telemetry/opentelemetry-collector-contrib/processor/remotetapprocessor
       - github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourcedetectionprocessor
